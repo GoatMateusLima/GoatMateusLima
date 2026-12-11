@@ -5,7 +5,7 @@
 <table border="0" cellspacing="0" cellpadding="0">
   <tr>
     <td width="50%" valign="middle" style="padding: 12px">
-      Desenvolvedor Full-Stack
+      Desenvolvedor Full-Stack | React | TypeScript | PostgreSQL | Node.Js
     </td>
     <td width="50%" valign="middle" align="center" style="padding: 12px">
       <img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" width="300">
